@@ -1,8 +1,8 @@
-# Hi, I'm Anura Ghodke
+# Hi, I'm Anura Ghodke!
 
-Fullstack AI software engineer building agent systems and creative AI tools.
+Fullstack AI software engineer building agentic systems and creative AI tools.
 
-Recent CMU AI grad working on multi-agent infrastructure, LLMs, and visual storytelling. 
+Recent CMU AI graduate working on multi-agent infrastructure, LLMs, and visual storytelling using computational methods. 
 
 🌐 [anura-ghodke.com](https://anura-ghodke.com)
 
